@@ -31,6 +31,10 @@ The goal of the project is to provide a clear interface for exploring, understan
 - **Audio preview** — internal note and chord playback through bundled SoundFonts, or your own `.sf2` file.
 - **MIDI input** — play chords live from a MIDI controller.
 - **MIDI export** — progressions and sequences as Standard MIDI Files (type 0) you can drop straight into your DAW.
+- **Audio Analyzer** — Frequency and spectral analysis, fundamental search, practical for setting up a synth!
+- **Frequencies and Volts** — Convert notes to frequencies in both directions and even voltages to tune your synth or its VCOs!
+- **Metronome** — Sound and light metronome with preroll and tap-tempo function
+- **Playground** — Play on your keyboard, visualize the notes, and analyze a chord in one click!
 
 ## Site
 
